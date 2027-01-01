@@ -1,10 +1,10 @@
 -- lumina-aurora-dark -- Lumina lualine theme (aurora, dark). Generated; do not edit.
 return {
-    normal = { a = { fg = '#041212', bg = '#6CD79D', gui = 'bold' }, b = { fg = '#B6C3C2', bg = '#061717' }, c = { fg = '#B6C3C2', bg = '#010B0C' } },
-    insert = { a = { fg = '#041212', bg = '#89CDF0', gui = 'bold' }, b = { fg = '#B6C3C2', bg = '#061717' }, c = { fg = '#B6C3C2', bg = '#010B0C' } },
-    visual = { a = { fg = '#041212', bg = '#BF9EF1', gui = 'bold' }, b = { fg = '#B6C3C2', bg = '#061717' }, c = { fg = '#B6C3C2', bg = '#010B0C' } },
-    replace = { a = { fg = '#041212', bg = '#D86F66', gui = 'bold' }, b = { fg = '#B6C3C2', bg = '#061717' }, c = { fg = '#B6C3C2', bg = '#010B0C' } },
-    command = { a = { fg = '#041212', bg = '#E9D487', gui = 'bold' }, b = { fg = '#B6C3C2', bg = '#061717' }, c = { fg = '#B6C3C2', bg = '#010B0C' } },
-    terminal = { a = { fg = '#041212', bg = '#C5D8ED', gui = 'bold' }, b = { fg = '#B6C3C2', bg = '#061717' }, c = { fg = '#B6C3C2', bg = '#010B0C' } },
-    inactive = { a = { fg = '#5A6D6D', bg = '#010B0C' }, b = { fg = '#5A6D6D', bg = '#010B0C' }, c = { fg = '#5A6D6D', bg = '#041212' } },
+    normal = { a = { fg = '#031815', bg = '#5FE4A2', gui = 'bold' }, b = { fg = '#B4C9C2', bg = '#0A2822' }, c = { fg = '#B4C9C2', bg = '#02100E' } },
+    insert = { a = { fg = '#031815', bg = '#80D6F7', gui = 'bold' }, b = { fg = '#B4C9C2', bg = '#0A2822' }, c = { fg = '#B4C9C2', bg = '#02100E' } },
+    visual = { a = { fg = '#031815', bg = '#CDAAFF', gui = 'bold' }, b = { fg = '#B4C9C2', bg = '#0A2822' }, c = { fg = '#B4C9C2', bg = '#02100E' } },
+    replace = { a = { fg = '#031815', bg = '#D86F66', gui = 'bold' }, b = { fg = '#B4C9C2', bg = '#0A2822' }, c = { fg = '#B4C9C2', bg = '#02100E' } },
+    command = { a = { fg = '#031815', bg = '#EFDB85', gui = 'bold' }, b = { fg = '#B4C9C2', bg = '#0A2822' }, c = { fg = '#B4C9C2', bg = '#02100E' } },
+    terminal = { a = { fg = '#031815', bg = '#B0E0DD', gui = 'bold' }, b = { fg = '#B4C9C2', bg = '#0A2822' }, c = { fg = '#B4C9C2', bg = '#02100E' } },
+    inactive = { a = { fg = '#6F8883', bg = '#02100E' }, b = { fg = '#6F8883', bg = '#02100E' }, c = { fg = '#6F8883', bg = '#031815' } },
   }

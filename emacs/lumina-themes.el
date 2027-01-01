@@ -3,7 +3,7 @@
 ;; Author: Razik Ikhlef <https://github.com/RazikSF>
 ;; Maintainer: Razik Ikhlef <https://github.com/RazikSF>
 ;; URL: https://github.com/RazikSF/lumina-themes
-;; Version: 1.0.0
+;; Version: 1.1.1
 ;; Package-Requires: ((emacs "27.1"))
 ;; Keywords: faces, themes
 ;;
@@ -32,10 +32,10 @@
 ;;
 ;;; Commentary:
 ;;
-;; Lumina is a family of fifteen flavors, each in a dark and a light
-;; variant, plus Vitrail, a high-contrast pair: 32 themes.  Rayleigh is
+;; Lumina is a family of sixteen flavors, each in a dark and a light
+;; variant, plus Vitrail, a high-contrast pair: 34 themes.  Rayleigh is
 ;; the default flavor, by night and by day.  The themes are plain
-;; `deftheme' files with no dependency, close to 3 000 faces each:
+;; `deftheme' files with no dependencies, close to 3,000 faces each:
 ;; core UI, built-in modes and over 150 packages (org, magit, vertico,
 ;; corfu, lsp, treemacs, mu4e, ...).
 ;;
@@ -44,7 +44,7 @@
 ;; M-x lumina-themes-select to pick a theme with completion,
 ;; M-x lumina-themes-toggle to switch between the dark and light twin.
 ;;
-;; Optional customisation, set BEFORE loading a theme (or call
+;; Optional customization, set BEFORE loading a theme (or call
 ;; `lumina-themes-reapply' after toggling them):
 ;;
 ;;   (setq lumina-themes-brighter-comments  nil)  ; bolder comments
@@ -64,7 +64,7 @@
 
 (defcustom lumina-themes-brighter-comments nil
   "When non-nil, comments are rendered at higher contrast.
-The default muted comment colour places the active code first.  Set
+The default muted comment color places the active code first.  Set
 this to t if you read or write extensive documentation directly in
 source files and want comments to stand out."
   :type 'boolean
@@ -98,7 +98,7 @@ Off by default: Lumina keeps italics for comments only."
 
 (defcustom lumina-themes-bold-keywords nil
   "When non-nil, render keywords in bold.
-Keywords are already semi-bold; this makes them bold."
+By default most flavors draw keywords at normal weight."
   :type 'boolean
   :group 'lumina-themes)
 
@@ -122,7 +122,7 @@ directory itself when the files are installed flat (MELPA).")
               custom-enabled-themes))
 
 (defun lumina-themes--apply-customizations (&optional theme)
-  "Apply user customisation variables to the current Lumina theme.
+  "Apply user customization variables to the current Lumina theme.
 THEME defaults to the currently enabled Lumina theme.  Only options
 that depart from the theme's own design touch a face."
   (let ((theme (or theme (lumina-themes--current-lumina-theme))))
@@ -148,7 +148,7 @@ that depart from the theme's own design touch a face."
 
 ;;;###autoload
 (defun lumina-themes-reapply ()
-  "Re-apply Lumina customisation variables to the current theme.
+  "Re-apply Lumina customization variables to the current theme.
 Call this after changing any `lumina-themes-*' variable to make
 the change take effect."
   (interactive)
@@ -232,11 +232,11 @@ Contrast variants keep their suffix."
     (message "Loaded %s" next)))
 
 (defun lumina-themes--on-enable (theme)
-  "Apply Lumina customisations when a Lumina THEME is enabled."
+  "Apply Lumina customizations when a Lumina THEME is enabled."
   (when (string-prefix-p "lumina-" (symbol-name theme))
     (lumina-themes--apply-customizations theme)))
 
-;; Apply customisations automatically when a Lumina theme is enabled.
+;; Apply customizations automatically when a Lumina theme is enabled.
 (if (boundp 'enable-theme-functions)
     ;; Emacs 29+: official hook.
     (add-hook 'enable-theme-functions #'lumina-themes--on-enable)

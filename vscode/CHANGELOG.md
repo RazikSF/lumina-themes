@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.1
+
+- Every flavor redrawn, dark first, then light: new backgrounds and new inks, from the same scenes.
+- Rayleigh keeps its colors, a little brighter; its current line and search matches are easier to see.
+- Doppler, a new flavor: coral, sky blue, lilac, gold and mint on deep navy, and on pearl gray by day.
+- Quartz stays rock crystal and takes rose keywords: raspberry by day.
+- Every code color reaches 4.5:1 on its background.
+- Line numbers easier to read.
+- Vitrail draws its own panel frames in VS Code.
+- American spelling throughout.
+
 ## 1.1.0
 
 - Every night redrawn as an immersion theme: its ground and all its inks come from one scene.
@@ -42,7 +53,7 @@
 - A fifth independent review applied: night search occurrences in a neutral grey instead of khaki or brown; Canopy's day keywords in leaf green, its rust on the strings and the lamp; Cherenkov's night in electric blue, apart from Petrol; Indigo's day violet and blue set apart.
 - Rayleigh, the sky blue by Rayleigh scattering: the blue hour by night, a clear noon by day; the default flavor, by night and by day (`:colorscheme lumina` in Neovim follows it).
 - Nebula, an emission nebula: oxygen cyan, sulphur gold, hydrogen rose on deep space; peacock ink on white by day.
-- Harbor, harbour lights on navy water, a nautical chart by day; Dusk, a warm mid-dark evening in orchid and honey.
+- Harbor, harbor lights on navy water, a nautical chart by day; Dusk, a warm mid-dark evening in orchid and honey.
 - At night the changed lines of diffs are violet, never brown; directories and their icons take one colour in every file browser and sidebar.
 - One grammar for the writing modes (Org, Markdown, LaTeX, ConTeXt, HTML, CSS, YAML, BibTeX): eight heading levels, tags, keys and values in fixed roles; decorative faces drawn from the flavor's inks; one code for modal states across Emacs and Neovim.
 - The family refounded: each flavor drawn from one scene and balanced on Rayleigh; new palettes for Cherenkov, Quartz, Dusk, Oxblood, Ember, Canopy, Harbor and Nebula.

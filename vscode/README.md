@@ -1,16 +1,15 @@
 # Lumina
 
-Fourteen colour themes, each with a dark and a light version, plus a
+Sixteen color themes, each with a dark and a light version, plus a
 high-contrast pair for low vision.
 
-Each flavor starts from a scene, a sky at dusk, a lagoon, a café, a
-library, and takes its colours from it. The colours are calm and of even
-strength: none shouts louder than the others, so your eyes can rest
-anywhere on the screen. Rayleigh is the default flavor.
+Each flavor takes its background and every color from one scene: a sky at
+dusk, a lagoon, embers, an illuminated manuscript. Rayleigh is the default
+flavor.
 
 - **Easy on the eyes.** Soft text, tinted by the background.
-- **Readable by everyone.** Every colour stays legible and distinct,
-  colour-blind readers included.
+- **Readable.** Every code color reaches 4.5:1 on its background
+  (WCAG AA).
 - **The same everywhere.** One design in every editor, and in over 150
   Emacs packages.
 
@@ -97,6 +96,11 @@ The same themes exist for Emacs, Neovim, WezTerm and terminals:
 
 ![Polaire dark](https://raw.githubusercontent.com/RazikSF/lumina-themes/main/assets/vscode/lumina-polaire-dark.png)
 ![Polaire light](https://raw.githubusercontent.com/RazikSF/lumina-themes/main/assets/vscode/lumina-polaire-light.png)
+
+**Doppler**
+
+![Doppler dark](https://raw.githubusercontent.com/RazikSF/lumina-themes/main/assets/vscode/lumina-doppler-dark.png)
+![Doppler light](https://raw.githubusercontent.com/RazikSF/lumina-themes/main/assets/vscode/lumina-doppler-light.png)
 
 **Vitrail**
 

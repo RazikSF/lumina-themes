@@ -1,130 +1,184 @@
 # Lumina
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0078d4)](LICENSE)
 [![VS Code: Marketplace](https://img.shields.io/badge/VS%20Code-Marketplace-0078d4)](https://marketplace.visualstudio.com/items?itemName=RazikSF.lumina-themes)
 [![VSCodium · Cursor: Open VSX](https://img.shields.io/badge/VSCodium%20%C2%B7%20Cursor-Open%20VSX-a60ee5)](https://open-vsx.org/extension/RazikSF/lumina-themes)
 
-Colour themes for **Emacs**, **Neovim**, **VS Code**, **WezTerm** and your
-terminal: fifteen flavors, each with a dark and a light version, plus
+Color themes for **Emacs**, **Neovim**, **VS Code**, **WezTerm** and your
+terminal: sixteen flavors, each with a dark and a light version, plus
 Vitrail, a high-contrast pair for low vision.
 
-Each flavor starts from a scene, a sky at dusk, a lagoon, a peat fire, an
-illuminated manuscript, and takes its colours from it. The colours are calm and of even
-strength: none shouts louder than the others, so your eyes can rest
-anywhere on the screen. Rayleigh is the default flavor.
-
-Lumina is a family of **immersion themes**. At night above all, the
-background and every ink come from the same scene, so you do not look at
-a colour scheme: you sit inside it, at the blue hour, by a reactor pool,
-in an olive grove at dusk.
+Lumina is a family of **immersion themes**: each flavor takes its
+background and every ink from one scene: a sky at dusk, a lagoon, embers,
+an illuminated manuscript. Rayleigh is the default flavor.
 
 - **Easy on the eyes.** Soft text, tinted by the background.
-- **Readable by everyone.** Every colour stays legible and distinct,
-  colour-blind readers included.
-- **The same everywhere.** One design in every editor, and in over 150
-  Emacs packages.
+- **Readable.** Every code color reaches 4.5:1 on its background
+  (WCAG AA).
+- **The same everywhere.** One palette and one role per color in every
+  editor, and in over 150 Emacs packages; each editor's grammar decides
+  which words it can tell apart.
+
+**Install:** [Emacs](#emacs) · [Neovim](#neovim) · [VS Code](#vs-code) ·
+[WezTerm](#wezterm) · [other terminals](#terminals-and-other-tools-base24)
 
 <img src="assets/screens/lumina-rayleigh-dark.svg" width="100%">
 <img src="assets/screens/lumina-rayleigh-light.svg" width="100%">
 
 *Rayleigh, the default flavor, in Emacs: the blue hour by night, a clear noon by day.*
 
-<img src="assets/vscode/lumina-rayleigh-dark.png" width="100%">
+<img src="assets/duo/lumina-rayleigh-dark.png" width="100%">
 
-<img src="assets/nvim/lumina-rayleigh-dark.png" width="54%"> <img src="assets/terminal/lumina-rayleigh-dark.png" width="44%">
-
-*The same Rayleigh in VS Code, Neovim and the terminal.*
+*The same Rayleigh in VS Code (with the Python extension), Neovim (tree-sitter alone) and the terminal. The language server knows that `dataclass` and `field` are callables; a grammar alone does not.*
 
 ## Flavors
 
 <!-- flavors -->
-| | Flavor | Dark | Light |
-|---|---|---|---|
-| <img src="assets/swatches/lumina-rayleigh.svg" width="240"> | **Rayleigh** | Twilight after sunset: the blue hour, the Belt of Venus and the last gold | A clear sky at noon: sky-blue, gold and terracotta inks on cloud white |
-| <img src="assets/swatches/lumina-cherenkov.svg" width="240"> | **Cherenkov** | The blue glow of a reactor pool: electric blue, cyan and brass | The same glow by day: cobalt, teal and brass on blue-white paper |
-| <img src="assets/swatches/lumina-quartz.svg" width="240"> | **Quartz** | Rock crystal on a neutral night: clear keywords, ice blue, jade, lilac and rose | Crystal by daylight: graphite keywords, ice blue, jade and amethyst on white |
-| <img src="assets/swatches/lumina-olive.svg" width="240"> | **Olive** | An olive grove at night: sage, sky blue, honey, mauve and terracotta | Limestone in the Mediterranean sun: olive, sky and honey inks |
-| <img src="assets/swatches/lumina-dusk.svg" width="240"> | **Dusk** | Dusk over the hills: coral, honey, mint and lilac on a violet sky | The hour before sunset: brick coral and honey on lavender paper |
-| <img src="assets/swatches/lumina-oxblood.svg" width="240"> | **Oxblood** | Oxblood velvet: raspberry, candle gold, orchid, bottle green and teal | The velvet in daylight: raspberry ink on powder-pink paper |
-| <img src="assets/swatches/lumina-lagoon.svg" width="240"> | **Lagoon** | A lagoon at night: turquoise, coral, lavender and sand | Shallow water over white sand: teal, coral and lavender on aqua paper |
-| <img src="assets/swatches/lumina-ember.svg" width="240"> | **Ember** | A peat fire: ember orange, straw gold, sage and steel blue | Warm ash in the morning: ember, straw and moss inks on ash paper |
-| <img src="assets/swatches/lumina-canopy.svg" width="240"> | **Canopy** | Under the forest canopy: amber, leaf green, sky blue and berry red | Light through the leaves: amber and leaf inks on soft green paper |
-| <img src="assets/swatches/lumina-harbor.svg" width="240"> | **Harbor** | A harbour at night: coral lights, sand, sea green and sky blue on navy | A sea chart: navy ink, coral and sea green on cream paper |
-| <img src="assets/swatches/lumina-espresso.svg" width="240"> | **Espresso** | Smoked tea in a coffee roastery: lavender, honey, mint and terracotta on roasted brown | Crema paper, espresso ink, violet and terracotta |
-| <img src="assets/swatches/lumina-aurora.svg" width="240"> | **Aurora** | The northern lights: aurora green, pale gold, pink and violet on a black-teal night | A snowfield under the aurora: green, gold and pink inks on white |
-| <img src="assets/swatches/lumina-parchment.svg" width="240"> | **Parchment** | An illuminated manuscript by lamplight: gold leaf, vermilion, verdigris, lapis and purple | Vellum and iron-gall ink, with the illuminator's gold, vermilion and lapis |
-| <img src="assets/swatches/lumina-nebula.svg" width="240"> | **Nebula** | An indigo nebula: lavender, gold, jade and sky blue | The nebula in an atlas: violet and jade inks on lavender paper |
-| <img src="assets/swatches/lumina-polaire.svg" width="240"> | **Polaire** | A polar night: glacier blue, lilac and the low sun on the ice | Pale ice under a low sun: glacier and slate inks |
-| <img src="assets/swatches/lumina-vitrail.svg" width="240"> | **Vitrail** | Stained glass by night: cobalt, gold, emerald, ruby and amethyst glass lit in black lead, for low vision | Stained glass by day: jewel inks on pale stone, for low vision |
+Each swatch shows the six code colors in role order: keywords, functions, types,
+strings, constants, builtins; dark variant on the left, light on the right.
 
-The swatches show the six code colours in role order: keywords, functions,
-types, strings, constants, builtins; dark variant on the left, light on the right.
+| Flavor | Scene |
+|---|---|
+| <img src="assets/swatches/lumina-rayleigh.svg" width="240" alt="Rayleigh swatch"><br>**Rayleigh** | **Dark.** Twilight after sunset: the blue hour, a peach horizon, the lavender and pink Belt of Venus and the last gold<br>**Light.** A clear sky at noon: blue, gold, raspberry, brick and violet inks on pale sky paper |
+| <img src="assets/swatches/lumina-cherenkov.svg" width="240" alt="Cherenkov swatch"><br>**Cherenkov** | **Dark.** The blue glow of a reactor pool: electric blue, cyan, violet and brass on deep navy<br>**Light.** The same glow by day: cobalt, teal, violet and bronze inks on blue-white paper |
+| <img src="assets/swatches/lumina-quartz.svg" width="240" alt="Quartz swatch"><br>**Quartz** | **Dark.** Rock crystal at night: rose quartz, ice blue, lilac, aventurine green, honey and citrine on violet-gray stone<br>**Light.** Rock crystal by day: raspberry, glacier blue, violet, green, honey and citrine inks on pale gray stone |
+| <img src="assets/swatches/lumina-olive.svg" width="240" alt="Olive swatch"><br>**Olive** | **Dark.** An olive grove at night: olive green, apricot, sea green, honey and lavender on olive black<br>**Light.** An olive grove in the Mediterranean sun: olive, burnt orange, teal, honey and purple inks on pale olive paper |
+| <img src="assets/swatches/lumina-dusk.svg" width="240" alt="Dusk swatch"><br>**Dusk** | **Dark.** Dusk over the hills: orange, pink, periwinkle, gold and turquoise on a plum sky<br>**Light.** The hour before sunset: orange, pink, indigo, ochre and teal inks on lavender paper |
+| <img src="assets/swatches/lumina-oxblood.svg" width="240" alt="Oxblood swatch"><br>**Oxblood** | **Dark.** Oxblood velvet by candlelight: rose, candle gold, leaf green, mauve and turquoise on dark blood red<br>**Light.** The velvet in daylight: raspberry, bronze, leaf green, violet and teal inks on powder-pink paper |
+| <img src="assets/swatches/lumina-lagoon.svg" width="240" alt="Lagoon swatch"><br>**Lagoon** | **Dark.** A lagoon at night: turquoise, coral, lavender and sand on deep teal<br>**Light.** Shallow water at noon: teal, coral red, violet and sand-gold inks on aqua paper |
+| <img src="assets/swatches/lumina-ember.svg" width="240" alt="Ember swatch"><br>**Ember** | **Dark.** Embers in a dark hearth: glowing coral, amber, pink, straw yellow and flame blue on dark maroon<br>**Light.** Warm ash in the morning: ember red, bronze, pink, moss and blue inks on rosy ash paper |
+| <img src="assets/swatches/lumina-canopy.svg" width="240" alt="Canopy swatch"><br>**Canopy** | **Dark.** Under the forest canopy: leaf green, sunlit gold, turquoise, coral and orchid on deep forest green<br>**Light.** Light through the leaves: leaf green, bronze, teal, coral red and orchid inks on soft green paper |
+| <img src="assets/swatches/lumina-harbor.svg" width="240" alt="Harbor swatch"><br>**Harbor** | **Dark.** A harbor at night: lamp gold, sky blue, sea green, coral and violet on navy<br>**Light.** A sea chart: copper, sea blue, green, coral red and violet inks with navy text on cream paper |
+| <img src="assets/swatches/lumina-espresso.svg" width="240" alt="Espresso swatch"><br>**Espresso** | **Dark.** A coffee roastery at night: caramel, cream, sky blue, pistachio and rose on roasted brown<br>**Light.** Espresso text on crema paper: copper, bronze, blue and green inks |
+| <img src="assets/swatches/lumina-aurora.svg" width="240" alt="Aurora swatch"><br>**Aurora** | **Dark.** The northern lights: aurora green, violet, cyan, pink and pale gold on a green-black night<br>**Light.** A snowfield under the aurora: green, violet, sea blue, magenta and old gold inks on green-tinted snow |
+| <img src="assets/swatches/lumina-parchment.svg" width="240" alt="Parchment swatch"><br>**Parchment** | **Dark.** An illuminated manuscript by lamplight: lapis, gold leaf, verdigris, vermilion and purple on dark vellum<br>**Light.** Vellum by daylight: lapis, old gold, verdigris, vermilion and purple inks |
+| <img src="assets/swatches/lumina-nebula.svg" width="240" alt="Nebula swatch"><br>**Nebula** | **Dark.** A nebula in deep space: lavender, pink, turquoise and star gold on indigo black<br>**Light.** The nebula in an atlas: violet, magenta, teal and copper inks on lavender paper |
+| <img src="assets/swatches/lumina-polaire.svg" width="240" alt="Polaire swatch"><br>**Polaire** | **Dark.** A polar night: glacier blue, aurora green, violet, rose and the low sun on dark ice<br>**Light.** Pale ice under a low sun: glacier blue, aurora green, violet, copper and rose inks |
+| <img src="assets/swatches/lumina-doppler.svg" width="240" alt="Doppler swatch"><br>**Doppler** | **Dark.** A star receding in the night: redshifted coral, blueshifted sky, lilac, gold and mint on deep navy<br>**Light.** The same spectrum by day: coral red, blue, violet, bronze and green inks on pearl gray paper |
+| <img src="assets/swatches/lumina-vitrail.svg" width="240" alt="Vitrail swatch"><br>**Vitrail** | **Dark.** Stained glass by night: cobalt, gold, emerald, ruby and amethyst glass lit in black lead<br>**Light.** Stained glass by day: jewel inks on pale stone |
 
 ### Gallery
 
-**Rayleigh**
+Open a flavor to see it in Emacs, dark then light.
 
-<img src="assets/screens/lumina-rayleigh-dark.svg" width="49%"> <img src="assets/screens/lumina-rayleigh-light.svg" width="49%">
+<details><summary><b>Rayleigh</b></summary>
 
-**Cherenkov**
+<img src="assets/screens/lumina-rayleigh-dark.svg" width="100%">
+<img src="assets/screens/lumina-rayleigh-light.svg" width="100%">
 
-<img src="assets/screens/lumina-cherenkov-dark.svg" width="49%"> <img src="assets/screens/lumina-cherenkov-light.svg" width="49%">
+</details>
 
-**Quartz**
+<details><summary><b>Cherenkov</b></summary>
 
-<img src="assets/screens/lumina-quartz-dark.svg" width="49%"> <img src="assets/screens/lumina-quartz-light.svg" width="49%">
+<img src="assets/screens/lumina-cherenkov-dark.svg" width="100%">
+<img src="assets/screens/lumina-cherenkov-light.svg" width="100%">
 
-**Olive**
+</details>
 
-<img src="assets/screens/lumina-olive-dark.svg" width="49%"> <img src="assets/screens/lumina-olive-light.svg" width="49%">
+<details><summary><b>Quartz</b></summary>
 
-**Dusk**
+<img src="assets/screens/lumina-quartz-dark.svg" width="100%">
+<img src="assets/screens/lumina-quartz-light.svg" width="100%">
 
-<img src="assets/screens/lumina-dusk-dark.svg" width="49%"> <img src="assets/screens/lumina-dusk-light.svg" width="49%">
+</details>
 
-**Oxblood**
+<details><summary><b>Olive</b></summary>
 
-<img src="assets/screens/lumina-oxblood-dark.svg" width="49%"> <img src="assets/screens/lumina-oxblood-light.svg" width="49%">
+<img src="assets/screens/lumina-olive-dark.svg" width="100%">
+<img src="assets/screens/lumina-olive-light.svg" width="100%">
 
-**Lagoon**
+</details>
 
-<img src="assets/screens/lumina-lagoon-dark.svg" width="49%"> <img src="assets/screens/lumina-lagoon-light.svg" width="49%">
+<details><summary><b>Dusk</b></summary>
 
-**Ember**
+<img src="assets/screens/lumina-dusk-dark.svg" width="100%">
+<img src="assets/screens/lumina-dusk-light.svg" width="100%">
 
-<img src="assets/screens/lumina-ember-dark.svg" width="49%"> <img src="assets/screens/lumina-ember-light.svg" width="49%">
+</details>
 
-**Canopy**
+<details><summary><b>Oxblood</b></summary>
 
-<img src="assets/screens/lumina-canopy-dark.svg" width="49%"> <img src="assets/screens/lumina-canopy-light.svg" width="49%">
+<img src="assets/screens/lumina-oxblood-dark.svg" width="100%">
+<img src="assets/screens/lumina-oxblood-light.svg" width="100%">
 
-**Harbor**
+</details>
 
-<img src="assets/screens/lumina-harbor-dark.svg" width="49%"> <img src="assets/screens/lumina-harbor-light.svg" width="49%">
+<details><summary><b>Lagoon</b></summary>
 
-**Espresso**
+<img src="assets/screens/lumina-lagoon-dark.svg" width="100%">
+<img src="assets/screens/lumina-lagoon-light.svg" width="100%">
 
-<img src="assets/screens/lumina-espresso-dark.svg" width="49%"> <img src="assets/screens/lumina-espresso-light.svg" width="49%">
+</details>
 
-**Aurora**
+<details><summary><b>Ember</b></summary>
 
-<img src="assets/screens/lumina-aurora-dark.svg" width="49%"> <img src="assets/screens/lumina-aurora-light.svg" width="49%">
+<img src="assets/screens/lumina-ember-dark.svg" width="100%">
+<img src="assets/screens/lumina-ember-light.svg" width="100%">
 
-**Parchment**
+</details>
 
-<img src="assets/screens/lumina-parchment-dark.svg" width="49%"> <img src="assets/screens/lumina-parchment-light.svg" width="49%">
+<details><summary><b>Canopy</b></summary>
 
-**Nebula**
+<img src="assets/screens/lumina-canopy-dark.svg" width="100%">
+<img src="assets/screens/lumina-canopy-light.svg" width="100%">
 
-<img src="assets/screens/lumina-nebula-dark.svg" width="49%"> <img src="assets/screens/lumina-nebula-light.svg" width="49%">
+</details>
 
-**Polaire**
+<details><summary><b>Harbor</b></summary>
 
-<img src="assets/screens/lumina-polaire-dark.svg" width="49%"> <img src="assets/screens/lumina-polaire-light.svg" width="49%">
+<img src="assets/screens/lumina-harbor-dark.svg" width="100%">
+<img src="assets/screens/lumina-harbor-light.svg" width="100%">
 
-**Vitrail**
+</details>
 
-<img src="assets/screens/lumina-vitrail-dark.svg" width="49%"> <img src="assets/screens/lumina-vitrail-light.svg" width="49%">
+<details><summary><b>Espresso</b></summary>
+
+<img src="assets/screens/lumina-espresso-dark.svg" width="100%">
+<img src="assets/screens/lumina-espresso-light.svg" width="100%">
+
+</details>
+
+<details><summary><b>Aurora</b></summary>
+
+<img src="assets/screens/lumina-aurora-dark.svg" width="100%">
+<img src="assets/screens/lumina-aurora-light.svg" width="100%">
+
+</details>
+
+<details><summary><b>Parchment</b></summary>
+
+<img src="assets/screens/lumina-parchment-dark.svg" width="100%">
+<img src="assets/screens/lumina-parchment-light.svg" width="100%">
+
+</details>
+
+<details><summary><b>Nebula</b></summary>
+
+<img src="assets/screens/lumina-nebula-dark.svg" width="100%">
+<img src="assets/screens/lumina-nebula-light.svg" width="100%">
+
+</details>
+
+<details><summary><b>Polaire</b></summary>
+
+<img src="assets/screens/lumina-polaire-dark.svg" width="100%">
+<img src="assets/screens/lumina-polaire-light.svg" width="100%">
+
+</details>
+
+<details><summary><b>Doppler</b></summary>
+
+<img src="assets/screens/lumina-doppler-dark.svg" width="100%">
+<img src="assets/screens/lumina-doppler-light.svg" width="100%">
+
+</details>
+
+<details><summary><b>Vitrail</b></summary>
+
+<img src="assets/screens/lumina-vitrail-dark.svg" width="100%">
+<img src="assets/screens/lumina-vitrail-light.svg" width="100%">
+
+</details>
 <!-- /flavors -->
 
 ## Install
@@ -172,8 +226,8 @@ then in `config.el`:
 (load-theme 'lumina-rayleigh-dark t)
 ```
 
-The themes are plain `deftheme` files with no dependency. Each one sets
-about 3 000 faces: the core interface, built-in modes and over 150
+The themes are plain `deftheme` files with no dependencies. Each one sets
+about 3,000 faces: the core interface, built-in modes and over 150
 packages (org and org-modern, magit, vertico, corfu, company, consult,
 marginalia, embark, treemacs, dirvish, lsp-mode, eglot, tree-sitter,
 flycheck, flymake, meow, evil, vterm, mu4e, elfeed, markdown, web-mode,
@@ -194,7 +248,7 @@ you do not use are simply ignored.
 ```elisp
 (setq lumina-themes-italic-comments    t)    ; italic comments (default)
 (setq lumina-themes-italic-types       nil)  ; italic type names
-(setq lumina-themes-bold-keywords      nil)  ; bold instead of semi-bold keywords
+(setq lumina-themes-bold-keywords      nil)  ; bold keywords
 (setq lumina-themes-brighter-comments  nil)  ; comments at the docstring contrast
 (setq lumina-themes-comment-bg         nil)  ; tinted background behind comments
 (setq lumina-themes-padded-modeline    nil)  ; t, or a padding width in pixels
@@ -202,7 +256,7 @@ you do not use are simply ignored.
 
 ### Neovim
 
-Requires Neovim 0.8 or later with true colours (`termguicolors`, on by
+Requires Neovim 0.8 or later with true colors (`termguicolors`, on by
 default since Neovim 0.10 in terminals that support it). The
 colorschemes are written in Lua; Vim is not supported.
 
@@ -224,9 +278,9 @@ colorschemes are written in Lua; Vim is not supported.
 `:colorscheme lumina` picks the flavor named by `vim.g.lumina_flavor`
 (Rayleigh when it is unset), dark or light after `background`.
 
-Each colorscheme sets about 1 600 highlight groups: the interface,
+Each colorscheme sets about 1,700 highlight groups: the interface,
 tree-sitter captures, LSP semantic tokens, diagnostics, the terminal
-colours and some 40 plugins (telescope, fzf-lua, snacks, nvim-tree,
+colors and some 40 plugins (telescope, fzf-lua, snacks, nvim-tree,
 neo-tree, oil, nvim-cmp, blink.cmp, gitsigns, neogit, diffview, flash,
 leap, noice, which-key, trouble, lazy, mason, dap-ui, neotest,
 render-markdown, mini, bufferline, aerial and more). A lualine theme of
@@ -262,7 +316,7 @@ config.color_scheme = "lumina-rayleigh-dark"
 
 The `base24/` files are standard [tinted-theming](https://github.com/tinted-theming/home)
 schemes. Use them with [tinty](https://github.com/tinted-theming/tinty) or
-any tinted-theming template to colour your terminal, `bat`, `fzf`, `btop`
+any tinted-theming template to color your terminal, `bat`, `fzf`, `btop`
 and the rest of your tools.
 
 ## Names
@@ -270,13 +324,12 @@ and the rest of your tools.
 `lumina-<flavor>-<dark|light>`, for example `lumina-rayleigh-dark` or
 `lumina-aurora-light`, in every editor. The high-contrast pair is
 `lumina-vitrail-dark` and `lumina-vitrail-light`: text above 16:1,
-comments above 6:1, every code colour at 7:1 or more (WCAG AAA), and
-the six code colours kept apart for colour-blind readers.
+comments above 6:1, and every code color at 7:1 or more (WCAG AAA).
 
 ## Contributing
 
 The theme files are generated: please do not edit them by hand. Open an
-issue for a colour that lands wrong, an unreadable surface or a missing
+issue for a color that lands wrong, an unreadable surface or a missing
 package; name the face or highlight group and attach a screenshot.
 
 ## License

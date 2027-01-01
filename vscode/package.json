@@ -1,8 +1,8 @@
 {
   "name": "lumina-themes",
   "displayName": "Lumina Themes",
-  "description": "Fourteen flavors, each in dark and light: six code colours drawn from one scene, on tinted grounds. Vitrail is the high-contrast pair, for low vision.",
-  "version": "1.1.0",
+  "description": "Sixteen flavors, each in dark and light: six code colors drawn from one scene, on tinted grounds. Vitrail is the high-contrast pair, for low vision.",
+  "version": "1.1.1",
   "publisher": "RazikSF",
   "license": "MIT",
   "engines": {
@@ -192,6 +192,16 @@
         "label": "Lumina Vitrail Light",
         "uiTheme": "hc-light",
         "path": "./themes/lumina-vitrail-light-color-theme.json"
+      },
+      {
+        "label": "Lumina Doppler Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/lumina-doppler-dark-color-theme.json"
+      },
+      {
+        "label": "Lumina Doppler Light",
+        "uiTheme": "vs",
+        "path": "./themes/lumina-doppler-light-color-theme.json"
       }
     ]
   }
